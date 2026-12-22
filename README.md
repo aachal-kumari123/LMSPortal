@@ -22,9 +22,9 @@ The application provides role-based authentication, course and material manageme
 
 ## 3. Technology stack
 
-Frontend: React, Vite, Tailwind CSS, React Router, Axios, Lucide React.  
-Backend: Node.js, Express, Mongoose/MongoDB Atlas, JWT, bcrypt, Multer.  
-AI: official `@google/genai` JavaScript SDK.  
+Frontend: React, Vite, Tailwind CSS, React Router, Axios, Lucide React.
+Backend: Node.js, Express, Mongoose/MongoDB Atlas, JWT, bcrypt, Multer.
+AI: official `@google/genai` JavaScript SDK.
 Documents: pdf-parse, Mammoth, word-extractor.
 
 ## 4. System architecture
